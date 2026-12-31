@@ -11,3 +11,23 @@
 @keyframes arc-light{from{transform:translate(-2%,1%) rotate(-32deg);opacity:.4}to{transform:translate(5%,4%) rotate(-23deg);opacity:1}}
 @media(prefers-reduced-motion:reduce){.ambient::before,.ambient::after{animation:none;opacity:.65}}
 .ambient{opacity:.65}.shader-ready .ambient canvas{opacity:.14;mix-blend-mode:soft-light}
+
+/* Selected works */
+#portfolio{scroll-margin-top:6rem;background:#eee9e0}
+.work-list{display:grid;gap:1.5rem}
+.work-case{border:1px solid #cfc5b4;background:#fbf8f2;min-width:0}
+.work-case summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center}
+.work-case summary::-webkit-details-marker{display:none}
+.work-case img{display:block;width:100%;height:auto}
+.work-case summary>img{aspect-ratio:16/10;object-fit:cover}
+.work-intro{display:grid;gap:.7rem;padding:clamp(1rem,3vw,3rem)}
+.work-intro strong{font-size:clamp(1.35rem,3vw,2.25rem)}
+.work-intro small,.work-action{color:#694b24}
+.work-action{font-weight:700;text-decoration:underline;text-underline-offset:.25em}
+.work-case[open] .work-action{opacity:.65}
+.work-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;padding:1rem}
+.work-gallery figure{margin:0;min-width:0}
+.work-gallery img{aspect-ratio:4/3;object-fit:cover}
+.work-gallery figcaption{padding:.35rem 0;font-size:.9rem}
+.work-case a:focus-visible,.work-case summary:focus-visible{outline:3px solid #805523;outline-offset:2px}
+@media(max-width:680px){.work-case summary{grid-template-columns:1fr}.work-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}}
